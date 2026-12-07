@@ -1,1 +1,2 @@
 This is a new feature. It is very important . Bla Blaa!!
+This is second commit in feature branch.
